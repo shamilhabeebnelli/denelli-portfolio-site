@@ -83,3 +83,10 @@ footer {
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+
+.cpr { display: block; }
+.cpr .chead { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
+.cpr .crepo { font-weight: 700; font-size: 14px; }
+.cbadge { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 12px; border: 1px solid var(--ln); color: var(--mu); }
+.cbadge.m { background: var(--a); color: #04140f; border-color: var(--a); }
+.cpr.merged { border-color: var(--a); }
